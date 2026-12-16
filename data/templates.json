@@ -389,7 +389,7 @@
      "fill": "$tagFill",
      "align": "left",
      "stroke": "$tagStroke",
-     "strokeWidth": 3.0,
+     "strokeWidth": 3,
      "runs": [],
      "editable": true,
      "lockedPosition": true
@@ -491,7 +491,7 @@
      "x": 0,
      "y": 0,
      "w": 1200,
-     "h": 360,
+     "h": 675,
      "fit": "cover",
      "hint": "対談する人物の首から下・手元",
      "optional": false,
@@ -507,7 +507,7 @@
      "w": 1200,
      "h": 368,
      "fill": "$paper",
-     "opacity": 0.98,
+     "opacity": 0.83,
      "radius": 0,
      "stroke": null,
      "strokeWidth": 0
@@ -580,7 +580,7 @@
       ],
       [
        1090,
-       471.0
+       471
       ],
       [
        1125,
@@ -735,7 +735,7 @@
      "fill": "$tagFill",
      "align": "left",
      "stroke": "$tagStroke",
-     "strokeWidth": 3.0,
+     "strokeWidth": 3,
      "runs": [],
      "editable": true,
      "lockedPosition": true
@@ -938,7 +938,7 @@
      "fill": "$tagFill",
      "align": "left",
      "stroke": "$tagStroke",
-     "strokeWidth": 3.0,
+     "strokeWidth": 3,
      "runs": [],
      "editable": true,
      "lockedPosition": true
@@ -1265,7 +1265,7 @@
      "h": 94,
      "fill": "$primary",
      "opacity": 1,
-     "radius": 47.0,
+     "radius": 47,
      "stroke": null,
      "strokeWidth": 0
     },
@@ -1322,7 +1322,7 @@
      "fill": "$tagFill",
      "align": "left",
      "stroke": "$tagStroke",
-     "strokeWidth": 3.0,
+     "strokeWidth": 3,
      "runs": [],
      "editable": true,
      "lockedPosition": true
@@ -1496,7 +1496,7 @@
       ],
       [
        840,
-       455.0
+       455
       ],
       [
        875,
@@ -1637,7 +1637,7 @@
      "fill": "$tagFill",
      "align": "left",
      "stroke": "$tagStroke",
-     "strokeWidth": 3.0,
+     "strokeWidth": 3,
      "runs": [],
      "editable": true,
      "lockedPosition": true
