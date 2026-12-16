@@ -1,1 +1,485 @@
-[]
+[
+ {
+  "id": "teacher_board_m",
+  "path": "photos/teacher_board_m.jpg",
+  "label": "授業中の講師（男性・ホワイトボード）",
+  "keywords": [
+   "塾講師",
+   "授業",
+   "講師",
+   "指導",
+   "数学",
+   "正社員"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "teacher_board_f",
+  "path": "photos/teacher_board_f.jpg",
+  "label": "授業中の講師（女性）",
+  "keywords": [
+   "授業",
+   "講師",
+   "女性",
+   "好かれる",
+   "指導"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "students_study",
+  "path": "photos/students_study.jpg",
+  "label": "生徒の勉強",
+  "keywords": [
+   "生徒",
+   "勉強",
+   "学習",
+   "成績",
+   "受験"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "parent_meeting",
+  "path": "photos/parent_meeting.jpg",
+  "label": "保護者との面談",
+  "keywords": [
+   "保護者",
+   "面談",
+   "教室長",
+   "室長"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "office_suit_pc",
+  "path": "photos/office_suit_pc.jpg",
+  "label": "スーツでPC作業",
+  "keywords": [
+   "事務",
+   "仕事内容",
+   "教室長",
+   "働き方",
+   "業務"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "writing_docs",
+  "path": "photos/writing_docs.jpg",
+  "label": "書類を書く手元",
+  "keywords": [
+   "書類",
+   "契約",
+   "手続き",
+   "確定申告",
+   "申告"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "empty_classroom",
+  "path": "photos/empty_classroom.jpg",
+  "label": "誰もいない教室",
+  "keywords": [
+   "学校",
+   "教室",
+   "授業態度",
+   "非常勤"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "blackboard",
+  "path": "photos/blackboard.jpg",
+  "label": "黒板とチョーク",
+  "keywords": [
+   "教員",
+   "教師",
+   "黒板",
+   "先生",
+   "古典",
+   "科目"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "job_interview",
+  "path": "photos/job_interview.jpg",
+  "label": "面接",
+  "keywords": [
+   "面接",
+   "選考",
+   "採用",
+   "志望動機",
+   "内定"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "teacher_classroom_f",
+  "path": "photos/teacher_classroom_f.jpg",
+  "label": "教室に立つ教員（女性）",
+  "keywords": [
+   "教員",
+   "教師",
+   "先生",
+   "非常勤講師",
+   "学校"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "office_typing",
+  "path": "photos/office_typing.jpg",
+  "label": "オフィスでPC入力",
+  "keywords": [
+   "会社員",
+   "社会人",
+   "副業",
+   "オフィス"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "office_desk",
+  "path": "photos/office_desk.jpg",
+  "label": "オフィスのデスク",
+  "keywords": [
+   "会社員",
+   "オフィス",
+   "企業"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "job_search",
+  "path": "photos/job_search.jpg",
+  "label": "スマホとPCで求人検索",
+  "keywords": [
+   "求人",
+   "探し方",
+   "選び方",
+   "就職",
+   "転職"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "job_search_detail",
+  "path": "photos/job_search_detail.jpg",
+  "label": "求人情報の画面",
+  "keywords": [
+   "求人",
+   "求人票",
+   "応募",
+   "募集"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "desk_writing",
+  "path": "photos/desk_writing.jpg",
+  "label": "デスクで書きものをする手元",
+  "keywords": [
+   "書き方",
+   "例文",
+   "計画",
+   "まとめ"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "teacher_math_m",
+  "path": "photos/teacher_math_m.jpg",
+  "label": "数学を教える講師（男性）",
+  "keywords": [
+   "塾講師",
+   "未経験",
+   "数学",
+   "講師"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "one_on_one",
+  "path": "photos/one_on_one.jpg",
+  "label": "個別指導（講師と生徒）",
+  "keywords": [
+   "個別指導",
+   "家庭教師",
+   "生徒",
+   "指導",
+   "対処"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "one_on_one_2",
+  "path": "photos/one_on_one_2.jpg",
+  "label": "個別指導の手元",
+  "keywords": [
+   "個別指導",
+   "家庭教師",
+   "生徒",
+   "教え方"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "crossroads",
+  "path": "photos/crossroads.jpg",
+  "label": "分かれ道と道しるべ",
+  "keywords": [
+   "キャリア",
+   "将来",
+   "可能",
+   "後悔",
+   "何歳",
+   "選択",
+   "迷"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "night_classroom_clock",
+  "path": "photos/night_classroom_clock.jpg",
+  "label": "夜の教室と大時計",
+  "keywords": [
+   "残業",
+   "時間",
+   "夜",
+   "勤務時間"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "night_classroom",
+  "path": "photos/night_classroom.jpg",
+  "label": "夜の静かな教室",
+  "keywords": [
+   "1日",
+   "スケジュール",
+   "つらい",
+   "きつい",
+   "忙しい"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "three_party_meeting",
+  "path": "photos/three_party_meeting.jpg",
+  "label": "三者面談",
+  "keywords": [
+   "三者面談",
+   "進路",
+   "保護者",
+   "面談"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "resume_desk",
+  "path": "photos/resume_desk.jpg",
+  "label": "履歴書を書く",
+  "keywords": [
+   "履歴書",
+   "職務経歴書",
+   "応募書類",
+   "書類"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "interview_talk",
+  "path": "photos/interview_talk.jpg",
+  "label": "インタビュー・対談",
+  "keywords": [
+   "インタビュー",
+   "対談",
+   "本音",
+   "体験談",
+   "聞いてみた",
+   "実態"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "teacher_point_f",
+  "path": "photos/teacher_point_f.jpg",
+  "label": "ポイントを説明する講師（女性）",
+  "keywords": [
+   "ポイント",
+   "解説",
+   "講師",
+   "授業"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "teacher_suit_m",
+  "path": "photos/teacher_suit_m.jpg",
+  "label": "スーツの講師の授業",
+  "keywords": [
+   "塾講師",
+   "正社員",
+   "とは",
+   "講師"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "resume_pr",
+  "path": "photos/resume_pr.jpg",
+  "label": "履歴書と自己PR",
+  "keywords": [
+   "自己PR",
+   "履歴書",
+   "書き方",
+   "例文"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "analysis_report",
+  "path": "photos/analysis_report.jpg",
+  "label": "グラフ・データの資料",
+  "keywords": [
+   "データ",
+   "平均",
+   "推移",
+   "比較",
+   "ランキング",
+   "割合",
+   "調査"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "planner_writing",
+  "path": "photos/planner_writing.jpg",
+  "label": "手帳に予定を書く",
+  "keywords": [
+   "スケジュール",
+   "予定",
+   "年間",
+   "計画"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "career_counseling",
+  "path": "photos/career_counseling.jpg",
+  "label": "進路相談",
+  "keywords": [
+   "進路",
+   "相談",
+   "面談",
+   "生徒"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "calendar_desk",
+  "path": "photos/calendar_desk.jpg",
+  "label": "カレンダーと手帳",
+  "keywords": [
+   "休日",
+   "休み",
+   "年間",
+   "カレンダー",
+   "長期休暇"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "paperwork",
+  "path": "photos/paperwork.jpg",
+  "label": "書類に向き合う",
+  "keywords": [
+   "事務",
+   "業務",
+   "仕事内容",
+   "書類"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "bright_desk",
+  "path": "photos/bright_desk.jpg",
+  "label": "窓際の明るいデスク",
+  "keywords": [
+   "ワークライフバランス",
+   "ホワイト",
+   "在宅",
+   "オンライン",
+   "働きやすい"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "salary_calc",
+  "path": "photos/salary_calc.jpg",
+  "label": "給与明細と電卓",
+  "keywords": [
+   "年収",
+   "給料",
+   "月給",
+   "給与",
+   "収入",
+   "時給"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "salary_money",
+  "path": "photos/salary_money.jpg",
+  "label": "給与明細とお金",
+  "keywords": [
+   "年収",
+   "お金",
+   "手取り",
+   "ボーナス",
+   "副業",
+   "収入"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "walking_street",
+  "path": "photos/walking_street.jpg",
+  "label": "歩道を歩く人の後ろ姿",
+  "keywords": [
+   "転職",
+   "社会人",
+   "会社員",
+   "キャリア",
+   "大学教員"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "walking_city",
+  "path": "photos/walking_city.jpg",
+  "label": "オフィス街を歩く人",
+  "keywords": [
+   "転職",
+   "転職先",
+   "中途",
+   "大学講師"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ },
+ {
+  "id": "teacher_math_f",
+  "path": "photos/teacher_math_f.jpg",
+  "label": "高校数学の授業（女性講師）",
+  "keywords": [
+   "予備校",
+   "高校",
+   "講師",
+   "授業"
+  ],
+  "credit": "ChatGPTで生成した画像（2026-12-17、本人が用意）"
+ }
+]
